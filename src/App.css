@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f7e7ce;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.app {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.clock-card {
+  background-color: #1a3d35;
+  border: 2px solid #f7e7ce33;
+  border-radius: 20px;
+  padding: 60px 80px;
+  text-align: center;
+  box-shadow: 0 0 40px #f7e7ce22;
+  margin: 200px;
+}
+
+.label {
+  color: #f7e7ce99;
+  font-size: 16px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.date {
+  color: #f7e7ce;
+  font-size: 64px;
+  font-weight: 700;
+  letter-spacing: 6px;
+}
